@@ -1,0 +1,16 @@
+# 全局规范索引
+
+|编号|状态|文件|
+|---|---|---|
+|AI-CORE-001 V4.1|生效，摘要|[核心](00-Core/AI-CORE-001-V4.1.md)|
+|AI-CORE-002 V1.0|已并入核心|同上|
+|AI-LEARNING-001 V1.0|生效，摘要|[学习](01-AI-Learning/AI-LEARNING-001-V1.0.md)|
+|LITERATURE-CORE-001 V2.2|生效，摘要|[文学](04-Literature/LITERATURE-CORE-001-V2.2.md)|
+|DEV-CORE-003 V3.0|历史规范，合并关系待核实|[开发方法](02-Game-Development/General-Principles.md)|
+|ART-CORE-002 V1.0|候选|[美术方法](03-Art-Design/General-Principles.md)|
+|LITERATURE-RESEARCH-004 V1.0|已批准研究任务|原文待归档|
+|LITERATURE-RESEARCH-004-06 V1.0|专项研究方案，待批准|待归档|
+
+待核验原文及版本：CHIEF-DIRECTOR-001、DEV-CORE-005、DEV-STANDARD-005、ROADMAP-001、DESIGN-CORE-001、DESIGN-ART-001/002、ART-AI-001、DATA-DIRECTOR-001、MAIN-001-ART-003。不得将历史目录当作正式原文。
+
+公开范围：通用规范摘要；内部项目资料暂缓。
