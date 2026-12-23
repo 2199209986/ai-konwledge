@@ -14,3 +14,17 @@
 待核验原文及版本：CHIEF-DIRECTOR-001、DEV-CORE-005、DEV-STANDARD-005、ROADMAP-001、DESIGN-CORE-001、DESIGN-ART-001/002、ART-AI-001、DATA-DIRECTOR-001、MAIN-001-ART-003。不得将历史目录当作正式原文。
 
 公开范围：通用规范摘要；内部项目资料暂缓。
+
+## 已核实原文
+- [V4.1 完整版](00-Core/AI-CORE-001-V4.1-Full.md)
+- [V4.1 精简执行版](00-Core/AI-CORE-001-V4.1-Lite.md)
+
+## 知识管理入口
+- [效率](05-Efficiency/README.md)
+- [实际应用](06-Practical-Application/README.md)
+- [案例](07-Case-Studies/TEMPLATE.md)
+- [评估](08-Evaluation/TEMPLATE.md)
+- [错误](09-Error-Library/TEMPLATE.md)
+- [研究](10-Research-Index/TEMPLATE.md)
+- [周报](11-Weekly-Reports/TEMPLATE.md)
+- [待核验](Archive/Pending-Verification/README.md)
