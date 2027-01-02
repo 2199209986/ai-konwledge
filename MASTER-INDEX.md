@@ -2,7 +2,9 @@
 
 |编号|状态|文件|
 |---|---|---|
-|AI-CORE-001 V4.1|生效，摘要|[核心](00-Core/AI-CORE-001-V4.1.md)|
+|AI-CORE-001 V4.3|生效，现行最高规范|[V4.3 完整版](00-Core/AI-CORE-001-V4.3-Full.md) / [V4.3 精简版](00-Core/AI-CORE-001-V4.3-Lite.md)|
+|AI-CORE-001 V4.2|历史版本（已由 V4.3 继承）|[V4.2 完整版](00-Core/AI-CORE-001-V4.2-Full.md) / [V4.2 精简版](00-Core/AI-CORE-001-V4.2-Lite.md)|
+|AI-CORE-001 V4.1|历史版本（已由 V4.2/V4.3 继承）|[V4.1 摘要](00-Core/AI-CORE-001-V4.1.md)|
 |AI-CORE-002 V1.0|已并入核心|同上|
 |AI-LEARNING-001 V1.0|生效，摘要|[学习](01-AI-Learning/AI-LEARNING-001-V1.0.md)|
 |LITERATURE-CORE-001 V2.2|生效，摘要|[文学](04-Literature/LITERATURE-CORE-001-V2.2.md)|
@@ -16,8 +18,12 @@
 公开范围：通用规范摘要；内部项目资料暂缓。
 
 ## 已核实原文
-- [V4.1 完整版](00-Core/AI-CORE-001-V4.1-Full.md)
-- [V4.1 精简执行版](00-Core/AI-CORE-001-V4.1-Lite.md)
+- [V4.3 完整版](00-Core/AI-CORE-001-V4.3-Full.md)（现行生效）
+- [V4.3 精简执行版](00-Core/AI-CORE-001-V4.3-Lite.md)（现行生效）
+- [V4.2 完整版](00-Core/AI-CORE-001-V4.2-Full.md)（历史归档）
+- [V4.2 精简执行版](00-Core/AI-CORE-001-V4.2-Lite.md)（历史归档）
+- [V4.1 完整版](00-Core/AI-CORE-001-V4.1-Full.md)（历史归档）
+- [V4.1 精简执行版](00-Core/AI-CORE-001-V4.1-Lite.md)（历史归档）
 
 ## 知识管理入口
 - [效率](05-Efficiency/README.md)
